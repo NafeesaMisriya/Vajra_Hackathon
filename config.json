@@ -1,0 +1,34 @@
+{
+  "bank_001": {
+    "business_domain": "banking",
+    "products": ["credit card", "loan"],
+    "risk_keywords": ["fraud", "legal", "unauthorized"],
+    "compliance_rules": [
+      "Agent must disclose interest rates",
+      "No guaranteed returns"
+    ],
+    "escalation_threshold": 0.6
+  },
+
+  "telecom_001": {
+    "business_domain": "telecom",
+    "products": ["sim card", "data plan", "broadband"],
+    "risk_keywords": ["network down", "no signal", "complaint", "refund"],
+    "compliance_rules": [
+      "Agent must verify customer identity",
+      "Agent must inform refund policy"
+    ],
+    "escalation_threshold": 0.5
+  },
+
+  "ecommerce_001": {
+    "business_domain": "ecommerce",
+    "products": ["order", "delivery", "return"],
+    "risk_keywords": ["not delivered", "refund", "damaged", "wrong item"],
+    "compliance_rules": [
+      "Agent must confirm order ID",
+      "Agent must inform return window"
+    ],
+    "escalation_threshold": 0.4
+  }
+}

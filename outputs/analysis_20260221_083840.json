@@ -1,0 +1,40 @@
+{
+    "conversation_id": "da72921d-07d6-4034-876a-d99a9f7128b7",
+    "client_id": "telecom_001",
+    "business_domain": "telecom",
+    "conversation_analysis": {
+        "summary": "The customer reported an internet outage lasting two days, which is affecting their work from home. The agent explained it's due to network maintenance and scheduled a technician visit for the following day.",
+        "detected_language": "English",
+        "sentiment": "Negative",
+        "primary_intent": "Report an issue and seek resolution",
+        "key_entities": [
+            "internet",
+            "network maintenance",
+            "technician"
+        ],
+        "analysis_source": "LLM"
+    },
+    "policy_violations": [
+        {
+            "policy_id": "TEL_P3",
+            "policy_name": "Refund Disclosure Required",
+            "severity": "Medium",
+            "reason": "Mandatory phrase missing in agent response"
+        }
+    ],
+    "risk_assessment": {
+        "risk_score": 0.3,
+        "risk_level": "Low",
+        "red_flag": false
+    },
+    "priority_classification": "P2 - High",
+    "estimated_resolution": {
+        "estimated_resolution_hours": 72,
+        "sla_category": "default"
+    },
+    "resolution_status": {
+        "resolved": false,
+        "resolution_confidence": 0.5
+    },
+    "executive_summary": "The customer reported an internet outage lasting two days, which is affecting their work from home. The agent explained it's due to network maintenance and scheduled a technician visit for the following day. Policy violations detected requiring attention."
+}

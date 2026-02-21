@@ -1,0 +1,41 @@
+{
+    "conversation_id": "feaedeff-cb15-47dd-aef8-2dc6965968ae",
+    "client_id": "bank_001",
+    "business_domain": "banking",
+    "conversation_analysis": {
+        "summary": "The customer reports being double-charged for a credit card payment and expresses significant frustration, noting this is the third such incident this month.",
+        "detected_language": "Malayalam",
+        "sentiment": "Negative",
+        "primary_intent": "Resolve billing issue",
+        "key_entities": [
+            "credit card payment",
+            "double charge",
+            "third time",
+            "frustration"
+        ],
+        "analysis_source": "LLM"
+    },
+    "policy_violations": [
+        {
+            "policy_id": "BANK_P3",
+            "policy_name": "Mandatory Apology for Errors",
+            "severity": "Medium",
+            "reason": "Mandatory phrase missing in agent response"
+        }
+    ],
+    "risk_assessment": {
+        "risk_score": 0.3,
+        "risk_level": "Low",
+        "red_flag": false
+    },
+    "priority_classification": "P2 - High",
+    "estimated_resolution": {
+        "estimated_resolution_hours": 48,
+        "sla_category": "billing"
+    },
+    "resolution_status": {
+        "resolved": false,
+        "resolution_confidence": 0.5
+    },
+    "executive_summary": "The customer reports being double-charged for a credit card payment and expresses significant frustration, noting this is the third such incident this month. Policy violations detected requiring attention."
+}

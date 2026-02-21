@@ -1,0 +1,39 @@
+{
+    "conversation_id": "f8dd8cfc-7b30-4ce3-bb3a-49d74d7ef417",
+    "client_id": "bank_001",
+    "business_domain": "banking",
+    "conversation_analysis": {
+        "summary": "The customer was charged twice for a credit card payment and is frustrated, stating this is the third occurrence this month. The agent offered to investigate.",
+        "detected_language": "en",
+        "sentiment": "Negative",
+        "primary_intent": "Resolve billing issue",
+        "key_entities": [
+            "credit card payment",
+            "double charge"
+        ],
+        "analysis_source": "LLM"
+    },
+    "policy_violations": [
+        {
+            "policy_id": "BANK_P3",
+            "policy_name": "Mandatory Apology for Errors",
+            "severity": "Medium",
+            "reason": "Mandatory phrase missing in agent response"
+        }
+    ],
+    "risk_assessment": {
+        "risk_score": 0.3,
+        "risk_level": "Low",
+        "red_flag": false
+    },
+    "priority_classification": "P2 - High",
+    "estimated_resolution": {
+        "estimated_resolution_hours": 48,
+        "sla_category": "billing"
+    },
+    "resolution_status": {
+        "resolved": false,
+        "resolution_confidence": 0.5
+    },
+    "executive_summary": "The customer was charged twice for a credit card payment and is frustrated, stating this is the third occurrence this month. The agent offered to investigate. Policy violations detected requiring attention."
+}

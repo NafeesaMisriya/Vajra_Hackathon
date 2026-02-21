@@ -1,0 +1,41 @@
+{
+    "conversation_id": "a1835202-a911-4420-948b-6f05cb026ed4",
+    "client_id": "bank_001",
+    "business_domain": "banking",
+    "conversation_analysis": {
+        "summary": "\u0d09\u0d2a\u0d2d\u0d4b\u0d15\u0d4d\u0d24\u0d3e\u0d35\u0d4d: \u0d0e\u0d28\u0d4d\u0d31\u0d46 \u0d15\u0d4d\u0d30\u0d46\u0d21\u0d3f\u0d31\u0d4d\u0d31\u0d4d \u0d15\u0d3e\u0d7c\u0d21\u0d4d \u0d2a\u0d47\u0d2f\u0d4d\u200c\u0d2e\u0d46\u0d28\u0d4d\u0d31\u0d3f\u0d28\u0d4d \u0d30\u0d23\u0d4d\u0d1f\u0d41\u0d24\u0d35\u0d23 \u0d2a\u0d23\u0d02 \u0d08\u0d1f\u0d3e\u0d15\u0d4d\u0d15\u0d3f. \u0d0f\u0d1c\u0d28\u0d4d\u0d31\u0d4d: \u0d1e\u0d3e\u0d7b \u0d05\u0d24\u0d4d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f \u0d2a\u0d30\u0d3f\u0d36\u0d4b\u0d27\u0d3f\u0d15\u0d4d\u0d15\u0d1f\u0d4d\u0d1f\u0d46.",
+        "detected_language": "ml",
+        "sentiment": "Neutral",
+        "primary_intent": "Unknown",
+        "key_entities": [],
+        "risk_indicators": [],
+        "analysis_source": "Local NLP",
+        "customer_sentiment": "Neutral",
+        "agent_sentiment": "Neutral",
+        "customer_statements": "",
+        "agent_statements": ""
+    },
+    "policy_violations": [
+        {
+            "policy_id": "BANK_P3",
+            "policy_name": "Mandatory Apology for Errors",
+            "severity": "Medium",
+            "reason": "Mandatory phrase missing in agent response"
+        }
+    ],
+    "risk_assessment": {
+        "risk_score": 0.3,
+        "risk_level": "Low",
+        "red_flag": false
+    },
+    "priority_classification": "P3 - Medium",
+    "estimated_resolution": {
+        "estimated_resolution_hours": 72,
+        "sla_category": "default"
+    },
+    "resolution_status": {
+        "resolved": false,
+        "resolution_confidence": 0.5
+    },
+    "executive_summary": "\u0d09\u0d2a\u0d2d\u0d4b\u0d15\u0d4d\u0d24\u0d3e\u0d35\u0d4d: \u0d0e\u0d28\u0d4d\u0d31\u0d46 \u0d15\u0d4d\u0d30\u0d46\u0d21\u0d3f\u0d31\u0d4d\u0d31\u0d4d \u0d15\u0d3e\u0d7c\u0d21\u0d4d \u0d2a\u0d47\u0d2f\u0d4d\u200c\u0d2e\u0d46\u0d28\u0d4d\u0d31\u0d3f\u0d28\u0d4d \u0d30\u0d23\u0d4d\u0d1f\u0d41\u0d24\u0d35\u0d23 \u0d2a\u0d23\u0d02 \u0d08\u0d1f\u0d3e\u0d15\u0d4d\u0d15\u0d3f. \u0d0f\u0d1c\u0d28\u0d4d\u0d31\u0d4d: \u0d1e\u0d3e\u0d7b \u0d05\u0d24\u0d4d \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f \u0d2a\u0d30\u0d3f\u0d36\u0d4b\u0d27\u0d3f\u0d15\u0d4d\u0d15\u0d1f\u0d4d\u0d1f\u0d46. Policy violations detected requiring attention."
+}

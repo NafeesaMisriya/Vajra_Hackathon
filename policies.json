@@ -1,0 +1,166 @@
+{
+  "bank_001": {
+    "business_domain": "banking",
+
+    "policies": [
+      {
+        "policy_id": "BANK_P1",
+        "policy_name": "No Guaranteed Returns",
+        "type": "prohibited_phrase",
+        "trigger_phrases": ["guaranteed return", "100% safe investment"],
+        "severity": "High"
+      },
+      {
+        "policy_id": "BANK_P2",
+        "policy_name": "Fraud Escalation Required",
+        "type": "risk_phrase",
+        "trigger_phrases": ["fraud", "unauthorized transaction", "money stolen"],
+        "severity": "High"
+      },
+      {
+        "policy_id": "BANK_P3",
+        "policy_name": "Mandatory Apology for Errors",
+        "type": "mandatory_phrase",
+        "required_phrases": ["sorry", "apologize"],
+        "severity": "Medium"
+      }
+    ],
+
+    "sla_rules": {
+      "fraud": 24,
+      "loan": 72,
+      "credit card": 48,
+      "billing": 48,
+      "default": 72
+    },
+
+    "priority_thresholds": {
+      "P1": 8,
+      "P2": 5,
+      "P3": 3
+    }
+  },
+
+  "insurance_001": {
+    "business_domain": "insurance",
+
+    "policies": [
+      {
+        "policy_id": "INS_P1",
+        "policy_name": "No False Claim Approval",
+        "type": "prohibited_phrase",
+        "trigger_phrases": ["guaranteed claim approval", "claim always approved"],
+        "severity": "High"
+      },
+      {
+        "policy_id": "INS_P2",
+        "policy_name": "Claim Delay Escalation",
+        "type": "risk_phrase",
+        "trigger_phrases": ["claim delay", "no response", "pending claim"],
+        "severity": "High"
+      },
+      {
+        "policy_id": "INS_P3",
+        "policy_name": "Policy Disclosure Required",
+        "type": "mandatory_phrase",
+        "required_phrases": ["terms and conditions", "policy coverage"],
+        "severity": "Medium"
+      }
+    ],
+
+    "sla_rules": {
+      "claim": 48,
+      "policy renewal": 72,
+      "accident": 24,
+      "default": 72
+    },
+
+    "priority_thresholds": {
+      "P1": 8,
+      "P2": 5,
+      "P3": 3
+    }
+  },
+
+  "telecom_001": {
+    "business_domain": "telecom",
+
+    "policies": [
+      {
+        "policy_id": "TEL_P1",
+        "policy_name": "No False Network Guarantee",
+        "type": "prohibited_phrase",
+        "trigger_phrases": ["100% network uptime", "no downtime ever"],
+        "severity": "High"
+      },
+      {
+        "policy_id": "TEL_P2",
+        "policy_name": "Service Outage Escalation",
+        "type": "risk_phrase",
+        "trigger_phrases": ["no signal", "network down", "service outage"],
+        "severity": "High"
+      },
+      {
+        "policy_id": "TEL_P3",
+        "policy_name": "Refund Disclosure Required",
+        "type": "mandatory_phrase",
+        "required_phrases": ["refund policy", "compensation policy"],
+        "severity": "Medium"
+      }
+    ],
+
+    "sla_rules": {
+      "network": 12,
+      "billing": 48,
+      "refund": 72,
+      "default": 72
+    },
+
+    "priority_thresholds": {
+      "P1": 8,
+      "P2": 5,
+      "P3": 3
+    }
+  },
+
+  "ecommerce_001": {
+    "business_domain": "ecommerce",
+
+    "policies": [
+      {
+        "policy_id": "ECO_P1",
+        "policy_name": "No Fake Delivery Commitment",
+        "type": "prohibited_phrase",
+        "trigger_phrases": ["delivery guaranteed in 1 hour", "definitely delivered today"],
+        "severity": "High"
+      },
+      {
+        "policy_id": "ECO_P2",
+        "policy_name": "Refund Escalation Required",
+        "type": "risk_phrase",
+        "trigger_phrases": ["refund not received", "money not returned"],
+        "severity": "High"
+      },
+      {
+        "policy_id": "ECO_P3",
+        "policy_name": "Return Policy Disclosure Required",
+        "type": "mandatory_phrase",
+        "required_phrases": ["return policy", "refund timeline"],
+        "severity": "Medium"
+      }
+    ],
+
+    "sla_rules": {
+      "delivery": 24,
+      "refund": 48,
+      "return": 72,
+      "default": 72
+    },
+
+    "priority_thresholds": {
+      "P1": 8,
+      "P2": 5,
+      "P3": 3
+    }
+  }
+}

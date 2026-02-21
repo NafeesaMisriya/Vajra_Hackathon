@@ -1,0 +1,45 @@
+{
+    "conversation_id": "5f74ef17-ca58-4042-8683-b78d4ad987e3",
+    "client_id": "bank_001",
+    "business_domain": "banking",
+    "conversation_analysis": {
+        "summary": "The customer suspects fraud related to an investment, and the agent assures them that the investment is completely safe.",
+        "detected_language": "Hindi",
+        "sentiment": "Negative",
+        "primary_intent": "Express concern about fraud",
+        "key_entities": [
+            "fraud",
+            "investment"
+        ],
+        "analysis_source": "LLM"
+    },
+    "policy_violations": [
+        {
+            "policy_id": "BANK_P2",
+            "policy_name": "Fraud Escalation Required",
+            "severity": "High",
+            "reason": "Risk trigger detected: fraud"
+        },
+        {
+            "policy_id": "BANK_P3",
+            "policy_name": "Mandatory Apology for Errors",
+            "severity": "Medium",
+            "reason": "Mandatory phrase missing in agent response"
+        }
+    ],
+    "risk_assessment": {
+        "risk_score": 0.8,
+        "risk_level": "High",
+        "red_flag": true
+    },
+    "priority_classification": "P1 - Critical",
+    "estimated_resolution": {
+        "estimated_resolution_hours": 24,
+        "sla_category": "fraud"
+    },
+    "resolution_status": {
+        "resolved": false,
+        "resolution_confidence": 0.5
+    },
+    "executive_summary": "The customer suspects fraud related to an investment, and the agent assures them that the investment is completely safe. Policy violations detected requiring attention."
+}

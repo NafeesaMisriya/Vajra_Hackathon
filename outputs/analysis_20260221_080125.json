@@ -1,0 +1,42 @@
+{
+    "conversation_id": "28894ead-ec07-4a97-85d8-d51c5985694e",
+    "client_id": "bank_001",
+    "business_domain": "banking",
+    "conversation_analysis": {
+        "summary": "A customer was double-charged for a credit card payment and expressed frustration due to it being a recurring issue. The agent confirmed the transaction, committed to reversing the extra charge within 24 hours, and stated that a confirmation message would be sent.",
+        "detected_language": "English",
+        "sentiment": "Positive",
+        "primary_intent": "To resolve a double charge on a credit card payment.",
+        "key_entities": [
+            "credit card payment",
+            "double charge",
+            "extra charge",
+            "account details",
+            "Raysha"
+        ],
+        "analysis_source": "LLM"
+    },
+    "policy_violations": [
+        {
+            "policy_id": "BANK_P3",
+            "policy_name": "Mandatory Apology for Errors",
+            "severity": "Medium",
+            "reason": "Mandatory phrase missing in agent response"
+        }
+    ],
+    "risk_assessment": {
+        "risk_score": 0.3,
+        "risk_level": "Low",
+        "red_flag": false
+    },
+    "priority_classification": "P3 - Medium",
+    "estimated_resolution": {
+        "estimated_resolution_hours": 48,
+        "sla_category": "credit card"
+    },
+    "resolution_status": {
+        "resolved": false,
+        "resolution_confidence": 0.5
+    },
+    "executive_summary": "A customer was double-charged for a credit card payment and expressed frustration due to it being a recurring issue. The agent confirmed the transaction, committed to reversing the extra charge within 24 hours, and stated that a confirmation message would be sent. Policy violations detected requiring attention."
+}
